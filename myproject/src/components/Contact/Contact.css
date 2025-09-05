@@ -1,0 +1,64 @@
+.contact {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: white; /* outer div white */
+  color: white; /* text inside form will stay white */
+}
+
+.contact h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #0f2027; /* heading color dark to show on white background */
+}
+
+form {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364); /* header gradient */
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: white; /* text inside form white */
+}
+
+form input,
+form textarea {
+  padding: 12px 15px;
+  border: 1px solid #203a43;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  transition: 0.3s;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+  color: #b0c4de;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #00e5ff;
+  box-shadow: 0 0 8px rgba(0, 229, 255, 0.4);
+}
+
+form button {
+  background: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #0f2027;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #00e5ff;
+  color: white;
+}

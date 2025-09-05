@@ -1,0 +1,50 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364); /* Dark Navy Gradient */
+  padding: 15px 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li {
+  cursor: pointer;
+  font-size: 16px;
+  color: #e0e0e0;
+  transition: 0.3s;
+}
+
+.navbar ul li:hover {
+  color: #00e5ff; /* Cyan Hover */
+  transform: scale(1.08);
+}
+
+.cart {
+  background: #00e5ff;
+  color: #0f2027;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cart:hover {
+  background: #ffffff;
+  color: #00e5ff;
+}

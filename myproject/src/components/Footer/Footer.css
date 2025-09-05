@@ -1,0 +1,26 @@
+.footer {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364); /* Dark Navy Gradient */
+  color: #e0e0e0;
+  text-align: center;
+  padding: 18px 0;
+  margin-top: 50px;
+  font-size: 14px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  box-shadow: 0 -4px 12px rgba(0,0,0,0.15);
+}
+
+.footer p {
+  margin: 0;
+  color: #ffffff; /* Text clean white */
+}
+
+.footer a {
+  color: #00e5ff; /* Accent color links */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
